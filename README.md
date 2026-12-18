@@ -1,114 +1,151 @@
-<div align="left">
- 
-<img src="./assets/shreyansh-name.svg?v=2" alt="Shreyansh Pathak" width="830" />
+<div align="center">
 
-<p><b><i>FullStack Engineer, Mastering Telegram Architecture/Ecosystem and Cloud Services.</i></b></p>
+# SHREYANSHIO
+
+### Building useful software. Turning ideas into products.
+
+A project-first portfolio spanning **AI**, **developer tools**, **productivity**, and **education technology**.
 
 <p>
-  <a href="https://t.me/shreyanshhh_08"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white"/></a>
-  <a href="https://www.linkedin.com/in/shreyanshio/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="https://www.instagram.com/_shreyansh.io/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
+  <a href="#selected-projects">SELECTED PROJECTS</a> &nbsp;·&nbsp;
+  <a href="#technology">TECHNOLOGY</a> &nbsp;·&nbsp;
+  <a href="#github-activity">GITHUB ACTIVITY</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/shreyanshio/">CONNECT</a>
 </p>
 
 </div>
 
 ---
 
-## ✪  About  
+## Selected Projects
 
-I build full-stack projects, AI tools, and Telegram bots, mostly because an idea rarely leaves me alone until I've tried building it. Still learning, still shipping, and occasionally debugging my own confidence.
-
-- AI/ML student who spends a questionable amount of time turning ideas into software.
-- Building **Brainy** and exploring AI, full-stack development, and open source.
-- Learning brick by brick 😉.
-
-
-## 🛠️ Languages & Core
-
-<div align="center">
-
-**Languages**
-<br/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white"/>
-
-**Frontend & Design**
-<br/>
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-<img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white"/>
-
-**Backend & Databases**
-<br/>
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
-<img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white"/>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black"/>
-
-**Cloud & Deployment**
-<br/>
-<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
-<img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white"/>
-<img src="https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white"/>
-
-**Tools**
-<br/>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
-<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
-
-
-</div>
-
-
-
-##  Featured Projects
+Four projects built around real workflows and practical problems.
 
 <table>
-<tr>
-<td width="33%" valign="top">
+  <tr>
+    <td width="50%" valign="top">
 
-### 📋 [TaskBoard](https://github.com/shreyanshio/taskboard)
-Student productivity platform with tasks, Pomodoro, analytics, calendar and Telegram login.
+### 🧠 Brainy AI
 
-`FastAPI` `Supabase` `JavaScript`
+**A multi-provider AI study companion.**
 
-<a href="https://github.com/shreyanshio/taskboard"><img src="https://img.shields.io/github/stars/shreyanshio/taskboard?style=for-the-badge&logo=github&color=7aa2f7&labelColor=1a1b26"/></a>
+A unified learning assistant across web and Telegram, combining adaptive model routing with multimodal problem solving and a dedicated PDF Study Studio.
 
-</td>
-<td width="33%" valign="top">
+- Adaptive routing across multiple AI providers
+- Image-based question solving and document Q&A
+- Study notes, quizzes, and flashcard workflows
 
-### 🧠 [Brainy AI](https://github.com/shreyanshio/BrainyAi)
-BRAINY is an advanced, multi-provider AI assistant designed primarily as a study companion. It seamlessly bridges a feature-rich Telegram Bot with a modern, Brainy-style web interface.
+<p><sub>PYTHON · NEXT.JS · TYPESCRIPT · SUPABASE</sub></p>
 
-`Python` `Telegram Bot API` `Multi-LLM`
+<p>
+  <a href="https://brainyai.cenai.workers.dev/">Live app ↗</a> ·
+  <a href="https://t.me/AiChatExpert_Bot">Telegram bot ↗</a> ·
+  <a href="https://github.com/shreyanshio/BrainyAi">Source ↗</a>
+</p>
 
-<a href="https://github.com/shreyanshio/BrainyAi"><img src="https://img.shields.io/github/stars/shreyanshio/BrainyAi?style=for-the-badge&logo=github&color=7aa2f7&labelColor=1a1b26"/></a>
+  </td>
+  <td width="50%" valign="top">
 
-</td>
-<td width="33%" valign="top">
+### ⚡ TASKBOARD
 
-### ⬇️ [Void Fetch](https://github.com/shreyanshio/voidmedia_bot)
-Social media downloader with multi-source fallback and song identification.
+**A connected workspace for getting things done.**
 
-`Python` `yt-dlp` `Supabase`
+A productivity and study workspace that brings everyday planning, focused work, routines, and progress tracking into one place.
 
-<a href="https://github.com/shreyanshio/voidmedia_bot"><img src="https://img.shields.io/github/stars/shreyanshio/voidmedia_bot?style=for-the-badge&logo=github&color=7aa2f7&labelColor=1a1b26"/></a>
+- Tasks, priorities, subtasks, and calendar
+- Study sessions, Pomodoro focus, and routines
+- Activity-based analytics, streaks, and quick notes
 
-</td>
-</tr>
+<p><sub>PRODUCTIVITY · STUDY WORKFLOWS · ANALYTICS</sub></p>
+
+<p>
+  <a href="https://github.com/shreyanshio/taskboard">Explore repository ↗</a>
+</p>
+
+  </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+
+### 🎓 Saksham FLN
+
+**Adaptive learning support for primary classrooms.**
+
+An AI-assisted diagnostic and remedial learning platform designed to identify prerequisite-level learning gaps and turn classroom assessments into actionable five-day learning pathways.
+
+- Skill-gap diagnosis beyond marks and pass/fail labels
+- Offline-aware workflows for low-connectivity environments
+- Teacher tools with Gujarati, Hindi, and English support
+
+<p><sub>EDTECH · NEXT.JS · TYPESCRIPT · OFFLINE-FIRST</sub></p>
+
+<p>
+  <a href="https://sakshamfln.vercel.app/">Live demo ↗</a> ·
+  <a href="https://github.com/shreyanshio/saksham-fln">Source ↗</a>
+</p>
+
+    </td>
+    <td width="50%" valign="top">
+
+### ✦ ProjectSpark
+
+**An AI architect for student capstone projects.**
+
+Transforms a student's interests and existing skills into practical project blueprints—with guidance that takes an idea from initial scope to a defensible engineering build.
+
+- Tailored project ideas with skill-match reasoning
+- Architecture, technology, and phased roadmap guidance
+- AI-assisted scope refinement and viva preparation
+
+<p><sub>AI PRODUCT · NEXT.JS · GEMINI · FIREBASE</sub></p>
+
+<p>
+  <strong>PromptWars X × Parul University · Rank #3 / 511</strong><br />
+  <a href="https://promptwarsx1.up.railway.app/">Project app ↗</a> ·
+  <a href="https://github.com/shreyanshio/PromptwarsX-1">Source ↗</a>
+</p>
+
+    </td>
+  </tr>
 </table>
+
+---
+
+## Technology
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask" />
+  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase" />
+  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare" />
+  <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
+</p>
+
+---
+
+## GitHub Activity
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=shreyanshio&show_icons=true&include_all_commits=true&hide_border=true&theme=transparent" alt="GitHub stats and commit activity" />
+  <img height="170" src="https://streak-stats.demolab.com?user=shreyanshio&hide_border=true&theme=transparent" alt="GitHub contribution streak" />
+</p>
+
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=shreyanshio&theme=github-compact&hide_border=true&area=true&custom_title=Contribution%20Activity" alt="GitHub contribution activity graph" />
+</p>
+
+---
+
 <div align="center">
 
-<i>𝐕𝐄𝐍𝐈 • 𝐕𝐈𝐃𝐈 • 𝐕𝐈𝐂𝐈</i>
+**Good ideas deserve to become useful things.**
+
+<a href="https://github.com/shreyanshio">GitHub</a> &nbsp;·&nbsp;
+<a href="https://www.linkedin.com/in/shreyanshio/">LinkedIn</a>
 
 </div>
