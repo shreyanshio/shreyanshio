@@ -3,7 +3,7 @@
 <table width="100%" border="1" bordercolor="#D7C6A2" cellpadding="22">
 <tr>
 <td width="68%" valign="middle" align="left">
-<img src="./assets/shreyansh-name.svg?v=8" alt="Shreyansh Pathak" width="520" />
+<img src="./assets/shreyansh-name.svg?v=9" alt="Shreyansh Pathak" width="520" />
 <p><strong><tt>FULL-STACK DEVELOPER ✦ CLOUD ARCHITECTURE</tt></strong></p>
 <p>Building useful products across web, AI, and automation while deepening my expertise in <strong>cloud architecture, scalable systems, and modern infrastructure.</strong></p>
 <p>
