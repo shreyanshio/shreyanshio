@@ -32,14 +32,14 @@
 <p>A web and Telegram learning workspace with adaptive model routing, multimodal problem solving, and document-based study tools.</p>
 <ul><li>Multi-provider AI orchestration</li><li>Image and document understanding</li><li>Study notes, quizzes, and flashcards</li></ul>
 <sub><tt>PYTHON · NEXT.JS · TYPESCRIPT · SUPABASE</tt></sub>
-<p><a href="https://brainyai.cenai.workers.dev/">LIVE ↗</a> · <a href="https://t.me/AiChatExpert_Bot">TELEGRAM ↗</a> · <a href="https://github.com/shreyanshio/BrainyAi">SOURCE ↗</a></p>
+<p><a href="https://brainyai.cenai.workers.dev/"><img src="https://img.shields.io/badge/LIVE-OPEN-D7C6A2?style=for-the-badge&labelColor=202020&logo=cloudflare&logoColor=D7C6A2" alt="Open Brainy AI live app"/></a> &nbsp; <a href="https://t.me/AiChatExpert_Bot"><img src="https://img.shields.io/badge/TELEGRAM-OPEN-D7C6A2?style=for-the-badge&labelColor=202020&logo=telegram&logoColor=D7C6A2" alt="Open Brainy AI Telegram bot"/></a> &nbsp; <a href="https://github.com/shreyanshio/BrainyAi"><img src="https://img.shields.io/badge/SOURCE-CODE-D7C6A2?style=for-the-badge&labelColor=202020&logo=github&logoColor=D7C6A2" alt="View Brainy AI source code"/></a></p>
 </td>
 <td width="50%" valign="top">
 <h3>⚡ <tt>TASKBOARD</tt></h3><strong>Productivity and study workspace</strong>
 <p>A unified space for planning tasks, managing routines, tracking focus sessions, and understanding productivity.</p>
 <ul><li>Tasks, priorities, subtasks, and calendar</li><li>Pomodoro, study sessions, and routines</li><li>Analytics, consistency tracking, and notes</li></ul>
 <sub><tt>PRODUCTIVITY · STUDY WORKFLOWS · ANALYTICS</tt></sub>
-<p><a href="https://github.com/shreyanshio/taskboard">SOURCE ↗</a></p>
+<p><a href="https://github.com/shreyanshio/taskboard"><img src="https://img.shields.io/badge/SOURCE-CODE-D7C6A2?style=for-the-badge&labelColor=202020&logo=github&logoColor=D7C6A2" alt="View TASKBOARD source code"/></a></p>
 </td>
 </tr>
 <tr>
@@ -48,7 +48,7 @@
 <p>An AI-assisted education platform that identifies foundational learning gaps and turns assessments into practical remedial pathways.</p>
 <ul><li>Skill-gap diagnosis</li><li>Structured five-day learning pathways</li><li>Gujarati, Hindi, and English support</li></ul>
 <sub><tt>EDTECH · NEXT.JS · TYPESCRIPT · OFFLINE-AWARE</tt></sub>
-<p><a href="https://sakshamfln.vercel.app/">LIVE ↗</a> · <a href="https://github.com/shreyanshio/saksham-fln">SOURCE ↗</a></p>
+<p><a href="https://sakshamfln.vercel.app/"><img src="https://img.shields.io/badge/LIVE-OPEN-D7C6A2?style=for-the-badge&labelColor=202020&logo=vercel&logoColor=D7C6A2" alt="Open Saksham FLN live app"/></a> &nbsp; <a href="https://github.com/shreyanshio/saksham-fln"><img src="https://img.shields.io/badge/SOURCE-CODE-D7C6A2?style=for-the-badge&labelColor=202020&logo=github&logoColor=D7C6A2" alt="View Saksham FLN source code"/></a></p>
 </td>
 <td width="50%" valign="top">
 <h3>✦ <tt>PROJECTSPARK</tt></h3><strong>AI capstone project architect</strong>
@@ -56,7 +56,7 @@
 <ul><li>Personalized project ideas</li><li>Architecture, technology, and milestone planning</li><li>Scope refinement and viva preparation</li></ul>
 <sub><tt>GENERATIVE AI · NEXT.JS · GEMINI · FIREBASE</tt></sub>
 <p><strong>PromptWars X × Parul University · Rank #3 / 511</strong></p>
-<p><a href="https://promptwarsx1.up.railway.app/">APP ↗</a> · <a href="https://github.com/shreyanshio/PromptwarsX-1">SOURCE ↗</a></p>
+<p><a href="https://promptwarsx1.up.railway.app/"><img src="https://img.shields.io/badge/APP-OPEN-D7C6A2?style=for-the-badge&labelColor=202020&logo=railway&logoColor=D7C6A2" alt="Open ProjectSpark app"/></a> &nbsp; <a href="https://github.com/shreyanshio/PromptwarsX-1"><img src="https://img.shields.io/badge/SOURCE-CODE-D7C6A2?style=for-the-badge&labelColor=202020&logo=github&logoColor=D7C6A2" alt="View ProjectSpark source code"/></a></p>
 </td>
 </tr>
 </table>
@@ -84,4 +84,4 @@
 
 ---
 
-<div align="center"><strong><tt>FROM AN IDEA TO SOMETHING PEOPLE CAN USE.</tt></strong><p><a href="https://github.com/shreyanshio">GITHUB</a> · <a href="https://www.linkedin.com/in/shreyanshio/">LINKEDIN</a></p></div>
+<div align="center"><strong><tt>FROM AN IDEA TO SOMETHING PEOPLE CAN USE.</tt></strong><p><a href="https://github.com/shreyanshio"><img src="https://img.shields.io/badge/GITHUB-PROFILE-D7C6A2?style=for-the-badge&labelColor=202020&logo=github&logoColor=D7C6A2" alt="Visit GitHub profile"/></a> &nbsp; <a href="https://www.linkedin.com/in/shreyanshio/"><img src="https://img.shields.io/badge/LINKEDIN-PROFILE-D7C6A2?style=for-the-badge&labelColor=202020&logo=linkedin&logoColor=D7C6A2" alt="Visit LinkedIn profile"/></a></p></div>
