@@ -4,14 +4,13 @@
 <tr>
 <td width="68%" valign="middle" align="left">
 <img src="./assets/shreyansh-name.svg?v=2" alt="Shreyansh Pathak" width="100%" />
-<p><strong>FULL-STACK DEVELOPER</strong> &nbsp; ✦ &nbsp; <strong>AI BUILDER</strong></p>
+<p><strong>FULL-STACK DEVELOPER</strong> &nbsp; ✦ &nbsp; <strong>PRODUCT ENGINEER</strong></p>
 <p>Building useful products across web, AI, and automation.<br/>Currently sharpening my skills in <strong>cloud architecture, scalable systems, and modern infrastructure.</strong></p>
 <p><a href="https://github.com/shreyanshio"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a> <a href="https://www.linkedin.com/in/shreyanshio/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a> <a href="https://t.me/shreyanshhh_08"><img src="https://img.shields.io/badge/TELEGRAM-229ED9?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/></a></p>
 </td>
-<td width="32%" align="center" valign="middle"><img src="https://avatars.githubusercontent.com/u/273758327?v=4" width="220" alt="Shreyansh's GitHub profile photo"/><br/><br/><strong>BUILD • LEARN • SHIP</strong></td>
+<td width="32%" align="center" valign="middle"><img src="https://wsrv.nl/?url=avatars.githubusercontent.com%2Fu%2F273758327%3Fv%3D4&amp;w=220&amp;h=220&amp;fit=cover&amp;mask=circle&amp;output=png" width="180" alt="Shreyansh's circular GitHub profile photo"/><br/><br/><strong>BUILD • LEARN • SHIP</strong></td>
 </tr>
 </table>
-<p><strong>PYTHON ✦ TYPESCRIPT ✦ JAVASCRIPT ✦ REACT ✦ NEXT.JS ✦ CLOUD ✦ AI</strong></p>
 </div>
 
 ---
