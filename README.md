@@ -4,7 +4,7 @@
 <tr>
 <td width="68%" valign="middle" align="left">
 <img src="./assets/shreyansh-name.svg?v=7" alt="Shreyansh Pathak" width="520" />
-<p><strong>FULL-STACK DEVELOPER ✦ CLOUD ARCHITECTURE</strong></p>
+<p><strong><tt>FULL-STACK DEVELOPER ✦ CLOUD ARCHITECTURE</tt></strong></p>
 <p>Building useful products across web, AI, and automation while deepening my expertise in <strong>cloud architecture, scalable systems, and modern infrastructure.</strong></p>
 <p>
 <a href="https://github.com/shreyanshio"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
@@ -15,7 +15,7 @@
 <td width="32%" align="center" valign="middle">
 <img src="https://wsrv.nl/?url=avatars.githubusercontent.com%2Fu%2F273758327%3Fv%3D4&amp;w=220&amp;h=220&amp;fit=cover&amp;mask=circle&amp;output=png" width="170" alt="Shreyansh's circular GitHub profile photo"/>
 <br/><br/>
-<strong>BUILD • LEARN • SHIP</strong>
+<strong><tt>BUILD • LEARN • SHIP</tt></strong>
 </td>
 </tr>
 </table>
@@ -23,38 +23,38 @@
 
 ---
 
-## BUILDS IN THE WILD
+<h2><tt>BUILDS IN THE WILD</tt></h2>
 
 <table width="100%" border="1" bordercolor="#D7C6A2" cellpadding="16">
 <tr>
 <td width="50%" valign="top">
-<h3>🧠 Brainy AI</h3><strong>AI-powered study companion</strong>
+<h3>🧠 <tt>BRAINY AI</tt></h3><strong>AI-powered study companion</strong>
 <p>A web and Telegram learning workspace with adaptive model routing, multimodal problem solving, and document-based study tools.</p>
 <ul><li>Multi-provider AI orchestration</li><li>Image and document understanding</li><li>Study notes, quizzes, and flashcards</li></ul>
-<sub>PYTHON · NEXT.JS · TYPESCRIPT · SUPABASE</sub>
+<sub><tt>PYTHON · NEXT.JS · TYPESCRIPT · SUPABASE</tt></sub>
 <p><a href="https://brainyai.cenai.workers.dev/">LIVE ↗</a> · <a href="https://t.me/AiChatExpert_Bot">TELEGRAM ↗</a> · <a href="https://github.com/shreyanshio/BrainyAi">SOURCE ↗</a></p>
 </td>
 <td width="50%" valign="top">
-<h3>⚡ TASKBOARD</h3><strong>Productivity and study workspace</strong>
+<h3>⚡ <tt>TASKBOARD</tt></h3><strong>Productivity and study workspace</strong>
 <p>A unified space for planning tasks, managing routines, tracking focus sessions, and understanding productivity.</p>
 <ul><li>Tasks, priorities, subtasks, and calendar</li><li>Pomodoro, study sessions, and routines</li><li>Analytics, consistency tracking, and notes</li></ul>
-<sub>PRODUCTIVITY · STUDY WORKFLOWS · ANALYTICS</sub>
+<sub><tt>PRODUCTIVITY · STUDY WORKFLOWS · ANALYTICS</tt></sub>
 <p><a href="https://github.com/shreyanshio/taskboard">SOURCE ↗</a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<h3>🎓 Saksham FLN</h3><strong>Adaptive foundational learning platform</strong>
+<h3>🎓 <tt>SAKSHAM FLN</tt></h3><strong>Adaptive foundational learning platform</strong>
 <p>An AI-assisted education platform that identifies foundational learning gaps and turns assessments into practical remedial pathways.</p>
 <ul><li>Skill-gap diagnosis</li><li>Structured five-day learning pathways</li><li>Gujarati, Hindi, and English support</li></ul>
-<sub>EDTECH · NEXT.JS · TYPESCRIPT · OFFLINE-AWARE</sub>
+<sub><tt>EDTECH · NEXT.JS · TYPESCRIPT · OFFLINE-AWARE</tt></sub>
 <p><a href="https://sakshamfln.vercel.app/">LIVE ↗</a> · <a href="https://github.com/shreyanshio/saksham-fln">SOURCE ↗</a></p>
 </td>
 <td width="50%" valign="top">
-<h3>✦ ProjectSpark</h3><strong>AI capstone project architect</strong>
+<h3>✦ <tt>PROJECTSPARK</tt></h3><strong>AI capstone project architect</strong>
 <p>Turns student interests and skills into engineering project blueprints, from idea selection to implementation planning and viva preparation.</p>
 <ul><li>Personalized project ideas</li><li>Architecture, technology, and milestone planning</li><li>Scope refinement and viva preparation</li></ul>
-<sub>GENERATIVE AI · NEXT.JS · GEMINI · FIREBASE</sub>
+<sub><tt>GENERATIVE AI · NEXT.JS · GEMINI · FIREBASE</tt></sub>
 <p><strong>PromptWars X × Parul University · Rank #3 / 511</strong></p>
 <p><a href="https://promptwarsx1.up.railway.app/">APP ↗</a> · <a href="https://github.com/shreyanshio/PromptwarsX-1">SOURCE ↗</a></p>
 </td>
@@ -63,19 +63,19 @@
 
 ---
 
-## TECH STACK
+<h2><tt>TECH STACK</tt></h2>
 
 <table width="100%" border="1" bordercolor="#D7C6A2" cellpadding="14">
-<tr><td width="24%"><strong>LANGUAGES</strong></td><td><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/> <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" alt="C"/> <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5"/> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3"/></td></tr>
-<tr><td><strong>FRONTEND</strong></td><td><img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/> <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"/> <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"/></td></tr>
-<tr><td><strong>BACKEND & DATA</strong></td><td><img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask"/> <img src="https://img.shields.io/badge/REST_APIs-5B6DCD?style=flat-square" alt="REST APIs"/> <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase"/> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/> <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase"/></td></tr>
-<tr><td><strong>AI & AUTOMATION</strong></td><td><img src="https://img.shields.io/badge/LLM_Integration-7B61FF?style=flat-square" alt="LLM integration"/> <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini"/> <img src="https://img.shields.io/badge/Groq-F55036?style=flat-square" alt="Groq"/> <img src="https://img.shields.io/badge/SymPy-3B5526?style=flat-square" alt="SymPy"/></td></tr>
-<tr><td><strong>CLOUD & TOOLS</strong></td><td><img src="https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare"/> <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel"/> <img src="https://img.shields.io/badge/Railway-0B0D0E?style=flat-square&logo=railway&logoColor=white" alt="Railway"/> <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/> <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></td></tr>
+<tr><td width="24%"><strong><tt>LANGUAGES</tt></strong></td><td><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/> <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" alt="C"/> <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5"/> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3"/></td></tr>
+<tr><td><strong><tt>FRONTEND</tt></strong></td><td><img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/> <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"/> <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"/></td></tr>
+<tr><td><strong><tt>BACKEND & DATA</tt></strong></td><td><img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask"/> <img src="https://img.shields.io/badge/REST_APIs-5B6DCD?style=flat-square" alt="REST APIs"/> <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase"/> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/> <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase"/></td></tr>
+<tr><td><strong><tt>AI & AUTOMATION</tt></strong></td><td><img src="https://img.shields.io/badge/LLM_Integration-7B61FF?style=flat-square" alt="LLM integration"/> <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini"/> <img src="https://img.shields.io/badge/Groq-F55036?style=flat-square" alt="Groq"/> <img src="https://img.shields.io/badge/SymPy-3B5526?style=flat-square" alt="SymPy"/></td></tr>
+<tr><td><strong><tt>CLOUD & TOOLS</tt></strong></td><td><img src="https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare"/> <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel"/> <img src="https://img.shields.io/badge/Railway-0B0D0E?style=flat-square&logo=railway&logoColor=white" alt="Railway"/> <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/> <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></td></tr>
 </table>
 
 ---
 
-## GITHUB SNAPSHOT
+<h2><tt>GITHUB SNAPSHOT</tt></h2>
 
 <div align="center">
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=shreyanshio&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0D1117&title_color=D7C6A2&text_color=C9D1D9&icon_color=D7C6A2" alt="GitHub statistics"/>
@@ -84,4 +84,4 @@
 
 ---
 
-<div align="center"><strong>FROM AN IDEA TO SOMETHING PEOPLE CAN USE.</strong><p><a href="https://github.com/shreyanshio">GITHUB</a> · <a href="https://www.linkedin.com/in/shreyanshio/">LINKEDIN</a></p></div>
+<div align="center"><strong><tt>FROM AN IDEA TO SOMETHING PEOPLE CAN USE.</tt></strong><p><a href="https://github.com/shreyanshio">GITHUB</a> · <a href="https://www.linkedin.com/in/shreyanshio/">LINKEDIN</a></p></div>
