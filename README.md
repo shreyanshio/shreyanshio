@@ -3,10 +3,8 @@
 <table width="100%" border="1" bordercolor="#D7C6A2" cellpadding="22">
 <tr>
 <td width="68%" valign="middle" align="left">
-<img src="./assets/shreyansh-name.svg?v=2" alt="Shreyansh Pathak" width="520" />
-<br/>
-<p><strong><sub>FULL-STACK DEVELOPER ✦ CLOUD ARCHITECTURE</sub></strong></p>
-<br/>
+<img src="./assets/shreyansh-name.svg?v=3" alt="Shreyansh Pathak" width="520" />
+<p><strong>FULL-STACK DEVELOPER ✦ CLOUD ARCHITECTURE</strong></p>
 <p>Building useful products across web, AI, and automation while deepening my expertise in <strong>cloud architecture, scalable systems, and modern infrastructure.</strong></p>
 <p>
 <a href="https://github.com/shreyanshio"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
