@@ -5,9 +5,9 @@
 <td width="68%" valign="middle" align="left">
 <img src="./assets/shreyansh-name.svg?v=2" alt="Shreyansh Pathak" width="520" />
 <br/>
-<h3>FULL-STACK DEVELOPER &nbsp; ✦ &nbsp; CLOUD ARCHITECTURE</h3>
-<p>Building useful products across web, AI, and automation.</p>
-<p>Currently deepening my expertise in <strong>cloud architecture, scalable systems, and modern infrastructure.</strong></p>
+<p><strong><sub>FULL-STACK DEVELOPER ✦ CLOUD ARCHITECTURE</sub></strong></p>
+<br/>
+<p>Building useful products across web, AI, and automation while deepening my expertise in <strong>cloud architecture, scalable systems, and modern infrastructure.</strong></p>
 <p>
 <a href="https://github.com/shreyanshio"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 <a href="https://www.linkedin.com/in/shreyanshio/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
