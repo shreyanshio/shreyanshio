@@ -39,7 +39,7 @@
 <p>A unified space for planning tasks, managing routines, tracking focus sessions, and understanding productivity.</p>
 <ul><li>Tasks, priorities, subtasks, and calendar</li><li>Pomodoro, study sessions, and routines</li><li>Analytics, consistency tracking, and notes</li></ul>
 <sub><tt>PRODUCTIVITY · STUDY WORKFLOWS · ANALYTICS</tt></sub>
-<p><a href="https://github.com/shreyanshio/taskboard"><img src="https://img.shields.io/badge/SOURCE-CODE-D7C6A2?style=for-the-badge&labelColor=202020&logo=github&logoColor=D7C6A2" alt="View TASKBOARD source code"/></a></p>
+<p><a href="https://github.com/shreyanshio/taskboard"><img src="https://img.shields.io/badge/SOURCE-CODE-D7C6A2?style=for-the-badge&labelColor=202020&logo=github&logoColor=D7C6A2" alt="View TASKBOARD source code"/></a> &nbsp; <a href="https://taskboard-5w6.pages.dev/"><img src="https://img.shields.io/badge/OPEN-APP-D7C6A2?style=for-the-badge&labelColor=202020&logo=cloudflare&logoColor=D7C6A2" alt="Open TASKBOARD app"/></a></p>
 </td>
 </tr>
 <tr>
