@@ -78,7 +78,7 @@
 <h2><tt>GITHUB SNAPSHOT</tt></h2>
 
 <div align="center">
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=shreyanshio&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0D1117&title_color=D7C6A2&text_color=C9D1D9&icon_color=D7C6A2" alt="GitHub statistics"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=shreyanshio&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0D1117&title_color=D7C6A2&text_color=C9D1D9&icon_color=D7C6A2&cache_seconds=21600" alt="GitHub statistics"/>
 <img width="49%" src="https://streak-stats.demolab.com?user=shreyanshio&hide_border=true&background=0D1117&stroke=D7C6A2&ring=D7C6A2&fire=E3A857&currStreakLabel=D7C6A2&currStreakNum=FFFFFF&sideLabels=C9D1D9&sideNums=FFFFFF&dates=8B949E" alt="GitHub contribution streak"/>
 </div>
 
