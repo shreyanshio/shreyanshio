@@ -82,6 +82,8 @@
 <img width="49%" src="https://streak-stats.demolab.com?user=shreyanshio&hide_border=true&background=0D1117&stroke=D7C6A2&ring=D7C6A2&fire=E3A857&currStreakLabel=D7C6A2&currStreakNum=FFFFFF&sideLabels=C9D1D9&sideNums=FFFFFF&dates=8B949E" alt="GitHub contribution streak"/>
 </div>
 
+<p align="center"><sub>Commit count shows commits only; total contributions also includes eligible pull requests and issues, so these numbers are not expected to match.</sub></p>
+
 ---
 
 <div align="center"><strong><tt>FROM AN IDEA TO SOMETHING PEOPLE CAN USE.</tt></strong><p><a href="https://github.com/shreyanshio"><img src="https://img.shields.io/badge/GITHUB-PROFILE-D7C6A2?style=for-the-badge&labelColor=202020&logo=github&logoColor=D7C6A2" alt="Visit GitHub profile"/></a> &nbsp; <a href="https://www.linkedin.com/in/shreyanshio/"><img src="https://img.shields.io/badge/LINKEDIN-PROFILE-D7C6A2?style=for-the-badge&labelColor=202020&logo=linkedin&logoColor=D7C6A2" alt="Visit LinkedIn profile"/></a></p></div>
