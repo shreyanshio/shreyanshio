@@ -23,7 +23,7 @@
 
 ---
 
-<h2><img src="./assets/section-builds.svg" alt="BUILDS IN THE WILD" width="219" height="42" /></h2>
+<h2><img src="./assets/section-builds.svg" alt="BUILDS IN THE WILD" width="329" height="46" /></h2>
 
 <table width="100%" border="1" bordercolor="#D7C6A2" cellpadding="16">
 <tr>
@@ -63,7 +63,7 @@
 
 ---
 
-<h2><img src="./assets/section-tech-stack.svg" alt="TECH STACK" width="156" height="42" /></h2>
+<h2><img src="./assets/section-tech-stack.svg" alt="TECH STACK" width="191" height="46" /></h2>
 
 <p><sub>A practical toolkit spanning full-stack development, backend systems, data, AI integrations, and cloud deployment.</sub></p>
 
@@ -114,7 +114,7 @@
 
 ---
 
-<h2><img src="./assets/section-github.svg" alt="GITHUB SNAPSHOT" width="209" height="42" /></h2>
+<h2><img src="./assets/section-github.svg" alt="GITHUB SNAPSHOT" width="305" height="46" /></h2>
 
 <div align="center">
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=shreyanshio&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0D1117&title_color=D7C6A2&text_color=C9D1D9&icon_color=D7C6A2" alt="GitHub statistics"/>
