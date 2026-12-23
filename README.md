@@ -23,19 +23,19 @@
 
 ---
 
-<h2><tt>BUILDS IN THE WILD</tt></h2>
+<h2><img src="./assets/section-builds.svg" alt="BUILDS IN THE WILD" width="219" height="42" /></h2>
 
 <table width="100%" border="1" bordercolor="#D7C6A2" cellpadding="16">
 <tr>
 <td width="50%" valign="top">
-<h3><img src="https://raw.githubusercontent.com/shreyanshio/BrainyAi/main/public/brand/brainy-app-icon.png" alt="Brainy AI logo" width="30" height="30" align="absmiddle"/> &nbsp;<tt>BRAINY AI</tt></h3><strong>AI-powered study companion</strong>
+<h3><img src="https://raw.githubusercontent.com/shreyanshio/BrainyAi/main/public/brand/brainy-white-logo-on-black.png" alt="BrainyAI logo" width="26" height="26" align="absmiddle"/> &nbsp;<tt>BRAINY AI</tt></h3><strong>AI-powered study companion</strong>
 <p>A web and Telegram learning workspace with adaptive model routing, multimodal problem solving, and document-based study tools.</p>
 <ul><li>Multi-provider AI orchestration</li><li>Image and document understanding</li><li>Study notes, quizzes, and flashcards</li></ul>
 <sub><tt>NEXT.JS · REACT · TYPESCRIPT · PYTHON · FLASK · SUPABASE</tt></sub>
 <p><a href="https://brainyai.cenai.workers.dev/"><img src="https://img.shields.io/badge/LIVE-OPEN-D7C6A2?style=for-the-badge&labelColor=202020&logo=cloudflare&logoColor=D7C6A2" alt="Open Brainy AI live app"/></a> &nbsp; <a href="https://t.me/AiChatExpert_Bot"><img src="https://img.shields.io/badge/TELEGRAM-OPEN-D7C6A2?style=for-the-badge&labelColor=202020&logo=telegram&logoColor=D7C6A2" alt="Open Brainy AI Telegram bot"/></a> &nbsp; <a href="https://github.com/shreyanshio/BrainyAi"><img src="https://img.shields.io/badge/SOURCE-CODE-D7C6A2?style=for-the-badge&labelColor=202020&logo=github&logoColor=D7C6A2" alt="View Brainy AI source code"/></a></p>
 </td>
 <td width="50%" valign="top">
-<h3><img src="https://raw.githubusercontent.com/shreyanshio/taskboard/main/frontend/public/favicon.svg" alt="TASKBOARD logo" width="30" height="30" align="absmiddle"/> &nbsp;<tt>TASKBOARD</tt></h3><strong>Productivity and study workspace</strong>
+<h3><img src="https://raw.githubusercontent.com/shreyanshio/taskboard/main/frontend/public/favicon.svg" alt="TASKBOARD logo" width="26" height="26" align="absmiddle"/> &nbsp;<tt>TASKBOARD</tt></h3><strong>Productivity and study workspace</strong>
 <p>A unified space for planning tasks, managing routines, tracking focus sessions, and understanding productivity.</p>
 <ul><li>Tasks, priorities, subtasks, and calendar</li><li>Pomodoro, study sessions, and routines</li><li>Analytics, consistency tracking, and notes</li></ul>
 <sub><tt>REACT · TYPESCRIPT · VITE · SUPABASE · CLOUDFLARE</tt></sub>
@@ -63,7 +63,7 @@
 
 ---
 
-<h2><tt>TECH STACK</tt></h2>
+<h2><img src="./assets/section-tech-stack.svg" alt="TECH STACK" width="156" height="42" /></h2>
 
 <p><sub>A practical toolkit spanning full-stack development, backend systems, data, AI integrations, and cloud deployment.</sub></p>
 
@@ -114,7 +114,7 @@
 
 ---
 
-<h2><tt>GITHUB SNAPSHOT</tt></h2>
+<h2><img src="./assets/section-github.svg" alt="GITHUB SNAPSHOT" width="209" height="42" /></h2>
 
 <div align="center">
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=shreyanshio&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0D1117&title_color=D7C6A2&text_color=C9D1D9&icon_color=D7C6A2" alt="GitHub statistics"/>
