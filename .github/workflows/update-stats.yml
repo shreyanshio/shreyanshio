@@ -1,0 +1,45 @@
+name: Update GitHub Stats Cards
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch latest stats and streak SVGs
+        run: |
+          set -e
+          curl -fsSL "https://github-readme-stats.vercel.app/api?username=shreyanshio&show_icons=true&bg_color=0B0D0F&border_color=303840&title_color=D6F25A&text_color=E8EDF0&icon_color=D6F25A&card_width=460" -o /tmp/stats-card.svg
+          curl -fsSL "https://streak-stats.demolab.com?user=shreyanshio&background=0B0D0F&border=303840&stroke=303840&ring=D6F25A&fire=C6F500&currStreakLabel=D6F25A&currStreakNum=E8EDF0&sideLabels=A0A9B2&sideNums=E8EDF0&dates=7B8792" -o /tmp/streak-card.svg
+
+          if grep -q "<svg" /tmp/stats-card.svg && ! grep -q "Something went wrong" /tmp/stats-card.svg; then
+            mv /tmp/stats-card.svg assets/stats-card.svg
+          else
+            echo "Skipping stats-card.svg (invalid or error response)"
+          fi
+
+          if grep -q "<svg" /tmp/streak-card.svg && ! grep -q "Something went wrong" /tmp/streak-card.svg; then
+            mv /tmp/streak-card.svg assets/streak-card.svg
+          else
+            echo "Skipping streak-card.svg (invalid or error response)"
+          fi
+
+      - name: Commit updated cards if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/stats-card.svg assets/streak-card.svg
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: refresh GitHub stats and streak cards"
+            git push
+          else
+            echo "No changes to commit."
+          fi

@@ -135,16 +135,11 @@
 
 <p><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/headings/activity-m-dark.svg" /><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/headings/activity-m-light.svg" /><source media="(prefers-color-scheme: dark)" srcset="./assets/headings/activity-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/headings/activity-light.svg" /><img src="./assets/headings/activity-dark.svg" width="100%" alt="GitHub Activity" /></picture></p>
 
-<table width="100%" border="1" bordercolor="#303840" cellpadding="14">
-<tr>
-<td width="50%" align="center" valign="middle">
-<img height="168" src="https://github-readme-stats.vercel.app/api?username=shreyanshio&amp;show_icons=true&amp;bg_color=0B0D0F&amp;border_color=303840&amp;title_color=D6F25A&amp;text_color=E8EDF0&amp;icon_color=D6F25A&amp;card_width=460" alt="GitHub statistics" />
-</td>
-<td width="50%" align="center" valign="middle">
-<img height="168" src="https://streak-stats.demolab.com?user=shreyanshio&amp;background=0B0D0F&amp;border=303840&amp;stroke=303840&amp;ring=D6F25A&amp;fire=C6F500&amp;currStreakLabel=D6F25A&amp;currStreakNum=E8EDF0&amp;sideLabels=A0A9B2&amp;sideNums=E8EDF0&amp;dates=7B8792" alt="GitHub contribution streak" />
-</td>
-</tr>
-</table>
+<p align="center">
+<img height="168" src="./assets/stats-card.svg" alt="GitHub statistics" />
+&nbsp;&nbsp;
+<img height="168" src="./assets/streak-card.svg" alt="GitHub contribution streak" />
+</p>
 
 <p align="center"><sub>Commit count covers commits only. Total contributions also includes eligible pull requests and issues, so the two numbers are not expected to match.</sub></p>
 
