@@ -50,48 +50,46 @@ jobs:
           STATS_VERSION="$(sha256sum assets/stats-card.svg | cut -c1-12)"
           STREAK_VERSION="$(sha256sum assets/streak-card.svg | cut -c1-12)"
 
-                    python - "$STATS_VERSION" "$STREAK_VERSION" <<'PY'
-                    from pathlib import Path
-                    import sys
-          
-                    readme = Path("README.md")
-                    lines = readme.read_text(encoding="utf-8").splitlines(keepends=True)
-          
-                    for filename, version in (
-                        ("stats-card.svg", sys.argv[1]),
-                        ("streak-card.svg", sys.argv[2]),
-                    ):
-                        marker = f"./assets/{filename}"
-                        matches = 0
-                        updated = []
-          
-                        for line in lines:
-                            position = line.find(marker)
-                            if position < 0:
-                                updated.append(line)
-                                continue
-          
-                            matches += 1
-                            end = position + len(marker)
-                            tail = line[end:]
-          
-                            # Remove an existing ?v=... value before adding the new hash.
-                            if tail.startswith("?v="):
-                                quote = tail.find('"')
-                                tail = tail[quote:] if quote >= 0 else ""
-          
-                            updated.append(
-                                line[:position] + marker + f"?v={version}" + tail
-                            )
-          
-                        if matches != 1:
-                            raise SystemExit(
-                                f"Expected exactly one README reference for {marker}; found {matches}"
-                            )
-                        lines = updated
-          
-                    readme.write_text("".join(lines), encoding="utf-8")
-                    PY
+          python - "$STATS_VERSION" "$STREAK_VERSION" <<'PY'
+          from pathlib import Path
+          import sys
+
+          readme = Path("README.md")
+          lines = readme.read_text(encoding="utf-8").splitlines(keepends=True)
+
+          for filename, version in (
+              ("stats-card.svg", sys.argv[1]),
+              ("streak-card.svg", sys.argv[2]),
+          ):
+              marker = f"./assets/{filename}"
+              matches = 0
+              updated = []
+
+              for line in lines:
+                  position = line.find(marker)
+                  if position < 0:
+                      updated.append(line)
+                      continue
+
+                  matches += 1
+                  end = position + len(marker)
+                  tail = line[end:]
+                  if tail.startswith("?v="):
+                      quote = tail.find('"')
+                      tail = tail[quote:] if quote >= 0 else ""
+
+                  updated.append(
+                      line[:position] + marker + f"?v={version}" + tail
+                  )
+
+              if matches != 1:
+                  raise SystemExit(
+                      f"Expected exactly one README reference for {marker}; found {matches}"
+                  )
+              lines = updated
+
+          readme.write_text("".join(lines), encoding="utf-8")
+          PY
 
       - name: Commit updated cards if changed
         run: |
