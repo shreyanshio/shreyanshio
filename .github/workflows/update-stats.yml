@@ -23,25 +23,31 @@ jobs:
         run: |
           set -euo pipefail
 
-          # include_all_commits=true switches the commits metric from
-          # current-year commits to the user's total public commits.
-          # cache_seconds matches this workflow's six-hour schedule.
-          curl -fsSL "https://github-readme-stats.vercel.app/api?username=shreyanshio&include_all_commits=true&show_icons=true&bg_color=0B0D0F&border_color=303840&title_color=D7C6A2&text_color=E8EDF0&icon_color=D7C6A2&card_width=460&cache_seconds=21600" -o /tmp/stats-card.svg
+          # The stats card must show all-time public commits, not only
+          # current-year commits. The six-hour cache matches this schedule.
+          STATS_URL="https://github-readme-stats.vercel.app/api?username=shreyanshio&include_all_commits=true&show_icons=true&bg_color=0B0D0F&border_color=303840&title_color=D7C6A2&text_color=E8EDF0&icon_color=D7C6A2&card_width=460&cache_seconds=21600"
+          STREAK_URL="https://streak-stats.demolab.com?user=shreyanshio&background=0B0D0F&border=303840&stroke=303840&ring=D7C6A2&fire=E0C089&currStreakLabel=D7C6A2&currStreakNum=E8EDF0&sideLabels=A0A9B2&sideNums=E8EDF0&dates=7B8792"
 
-          curl -fsSL "https://streak-stats.demolab.com?user=shreyanshio&background=0B0D0F&border=303840&stroke=303840&ring=D7C6A2&fire=E0C089&currStreakLabel=D7C6A2&currStreakNum=E8EDF0&sideLabels=A0A9B2&sideNums=E8EDF0&dates=7B8792" -o /tmp/streak-card.svg
-
-          if grep -q "<svg" /tmp/stats-card.svg && ! grep -q "Something went wrong" /tmp/stats-card.svg && grep -q "Total Commits" /tmp/stats-card.svg; then
-            mv /tmp/stats-card.svg assets/stats-card.svg
+          if curl -fsSL --retry 6 --retry-all-errors --retry-delay 10 --retry-max-time 120 "$STATS_URL" -o /tmp/stats-card.svg; then
+            if grep -q "<svg" /tmp/stats-card.svg && ! grep -q "Something went wrong" /tmp/stats-card.svg && grep -q "Total Commits" /tmp/stats-card.svg; then
+              mv /tmp/stats-card.svg assets/stats-card.svg
+              echo "Updated all-time GitHub stats card."
+            else
+              echo "::warning::Stats provider returned an invalid card. Keeping the last known good card."
+            fi
           else
-            echo "Stats card response was invalid; keeping the last known good card."
-            exit 1
+            echo "::warning::Stats provider remained unavailable after retries. Keeping the last known good card."
           fi
 
-          if grep -q "<svg" /tmp/streak-card.svg && ! grep -q "Something went wrong" /tmp/streak-card.svg; then
-            mv /tmp/streak-card.svg assets/streak-card.svg
+          if curl -fsSL --retry 6 --retry-all-errors --retry-delay 10 --retry-max-time 120 "$STREAK_URL" -o /tmp/streak-card.svg; then
+            if grep -q "<svg" /tmp/streak-card.svg && ! grep -q "Something went wrong" /tmp/streak-card.svg; then
+              mv /tmp/streak-card.svg assets/streak-card.svg
+              echo "Updated GitHub streak card."
+            else
+              echo "::warning::Streak provider returned an invalid card. Keeping the last known good card."
+            fi
           else
-            echo "Streak card response was invalid; keeping the last known good card."
-            exit 1
+            echo "::warning::Streak provider remained unavailable after retries. Keeping the last known good card."
           fi
 
       - name: Refresh GitHub image cache keys when card contents change
