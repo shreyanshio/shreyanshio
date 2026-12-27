@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: "0 */6 * * *"
   workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/update-stats.yml"
 
 permissions:
   contents: write
@@ -14,31 +19,71 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Fetch latest stats and streak SVGs
+      - name: Fetch all-time stats and latest streak SVGs
         run: |
-          set -e
-          curl -fsSL "https://github-readme-stats.vercel.app/api?username=shreyanshio&show_icons=true&bg_color=0B0D0F&border_color=303840&title_color=D7C6A2&text_color=E8EDF0&icon_color=D7C6A2&card_width=460" -o /tmp/stats-card.svg
+          set -euo pipefail
+
+          # include_all_commits=true switches the commits metric from
+          # current-year commits to the user's total public commits.
+          # cache_seconds matches this workflow's six-hour schedule.
+          curl -fsSL "https://github-readme-stats.vercel.app/api?username=shreyanshio&include_all_commits=true&show_icons=true&bg_color=0B0D0F&border_color=303840&title_color=D7C6A2&text_color=E8EDF0&icon_color=D7C6A2&card_width=460&cache_seconds=21600" -o /tmp/stats-card.svg
+
           curl -fsSL "https://streak-stats.demolab.com?user=shreyanshio&background=0B0D0F&border=303840&stroke=303840&ring=D7C6A2&fire=E0C089&currStreakLabel=D7C6A2&currStreakNum=E8EDF0&sideLabels=A0A9B2&sideNums=E8EDF0&dates=7B8792" -o /tmp/streak-card.svg
 
-          if grep -q "<svg" /tmp/stats-card.svg && ! grep -q "Something went wrong" /tmp/stats-card.svg; then
+          if grep -q "<svg" /tmp/stats-card.svg && ! grep -q "Something went wrong" /tmp/stats-card.svg && grep -q "Total Commits" /tmp/stats-card.svg; then
             mv /tmp/stats-card.svg assets/stats-card.svg
           else
-            echo "Skipping stats-card.svg (invalid or error response)"
+            echo "Stats card response was invalid; keeping the last known good card."
+            exit 1
           fi
 
           if grep -q "<svg" /tmp/streak-card.svg && ! grep -q "Something went wrong" /tmp/streak-card.svg; then
             mv /tmp/streak-card.svg assets/streak-card.svg
           else
-            echo "Skipping streak-card.svg (invalid or error response)"
+            echo "Streak card response was invalid; keeping the last known good card."
+            exit 1
           fi
+
+      - name: Refresh GitHub image cache keys when card contents change
+        run: |
+          set -euo pipefail
+
+          STATS_VERSION="$(sha256sum assets/stats-card.svg | cut -c1-12)"
+          STREAK_VERSION="$(sha256sum assets/streak-card.svg | cut -c1-12)"
+
+          python - "$STATS_VERSION" "$STREAK_VERSION" <<'PY'
+          from pathlib import Path
+          import re
+          import sys
+
+          readme = Path("README.md")
+          text = readme.read_text(encoding="utf-8")
+
+          replacements = (
+              (r'((?:src|srcset)="\./assets/stats-card\.svg)(?:\?v=[^"]*)?(")',
+               rf'\1?v={sys.argv[1]}\2'),
+              (r'((?:src|srcset)="\./assets/streak-card\.svg)(?:\?v=[^"]*)?(")',
+               rf'\1?v={sys.argv[2]}\2'),
+          )
+
+          for pattern, replacement in replacements:
+              text, count = re.subn(pattern, replacement, text)
+              if count != 1:
+                  raise SystemExit(
+                      f"Expected exactly one README reference for {pattern}; found {count}"
+                  )
+
+          readme.write_text(text, encoding="utf-8")
+          PY
 
       - name: Commit updated cards if changed
         run: |
+          set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/stats-card.svg assets/streak-card.svg
+          git add README.md assets/stats-card.svg assets/streak-card.svg
           if ! git diff --staged --quiet; then
-            git commit -m "chore: refresh GitHub stats and streak cards"
+            git commit -m "chore: refresh all-time GitHub stats cards"
             git push
           else
             echo "No changes to commit."
