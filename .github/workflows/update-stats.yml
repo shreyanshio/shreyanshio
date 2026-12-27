@@ -9,6 +9,7 @@ on:
       - main
     paths:
       - ".github/workflows/update-stats.yml"
+      - "scripts/update-github-stats.py"
 
 permissions:
   contents: write
@@ -19,41 +20,33 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Fetch all-time stats and latest streak SVGs
+      - name: Generate stats card from GitHub public API
+        env:
+          GITHUB_USERNAME: shreyanshio
+          GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
+          python scripts/update-github-stats.py
 
-          # The stats card must show all-time public commits, not only
-          # current-year commits. The six-hour cache matches this schedule.
-          STATS_URL="https://github-readme-stats.vercel.app/api?username=shreyanshio&include_all_commits=true&show_icons=true&bg_color=0B0D0F&border_color=303840&title_color=D7C6A2&text_color=E8EDF0&icon_color=D7C6A2&card_width=460&cache_seconds=21600"
+      - name: Refresh contribution streak card
+        run: |
+          set -euo pipefail
           STREAK_URL="https://streak-stats.demolab.com?user=shreyanshio&background=0B0D0F&border=303840&stroke=303840&ring=D7C6A2&fire=E0C089&currStreakLabel=D7C6A2&currStreakNum=E8EDF0&sideLabels=A0A9B2&sideNums=E8EDF0&dates=7B8792"
 
-          if curl -fsSL --retry 6 --retry-all-errors --retry-delay 10 --retry-max-time 120 "$STATS_URL" -o /tmp/stats-card.svg; then
-            if grep -q "<svg" /tmp/stats-card.svg && ! grep -q "Something went wrong" /tmp/stats-card.svg && grep -q "Total Commits" /tmp/stats-card.svg; then
-              mv /tmp/stats-card.svg assets/stats-card.svg
-              echo "Updated all-time GitHub stats card."
-            else
-              echo "::warning::Stats provider returned an invalid card. Keeping the last known good card."
-            fi
-          else
-            echo "::warning::Stats provider remained unavailable after retries. Keeping the last known good card."
-          fi
-
-          if curl -fsSL --retry 6 --retry-all-errors --retry-delay 10 --retry-max-time 120 "$STREAK_URL" -o /tmp/streak-card.svg; then
+          if curl -fsSL --retry 5 --retry-all-errors --retry-delay 8 --retry-max-time 90 "$STREAK_URL" -o /tmp/streak-card.svg; then
             if grep -q "<svg" /tmp/streak-card.svg && ! grep -q "Something went wrong" /tmp/streak-card.svg; then
               mv /tmp/streak-card.svg assets/streak-card.svg
               echo "Updated GitHub streak card."
             else
-              echo "::warning::Streak provider returned an invalid card. Keeping the last known good card."
+              echo "::warning::Streak provider returned an invalid SVG; keeping the last valid card."
             fi
           else
-            echo "::warning::Streak provider remained unavailable after retries. Keeping the last known good card."
+            echo "::warning::Streak provider was unavailable; keeping the last valid card."
           fi
 
       - name: Refresh GitHub image cache keys when card contents change
         run: |
           set -euo pipefail
-
           STATS_VERSION="$(sha256sum assets/stats-card.svg | cut -c1-12)"
           STREAK_VERSION="$(sha256sum assets/streak-card.svg | cut -c1-12)"
 
@@ -66,10 +59,10 @@ jobs:
           text = readme.read_text(encoding="utf-8")
 
           replacements = (
-              (r'((?:src|srcset)="\./assets/stats-card\.svg)(?:\?v=[^"]*)?(")',
-               rf'\1?v={sys.argv[1]}\2'),
-              (r'((?:src|srcset)="\./assets/streak-card\.svg)(?:\?v=[^"]*)?(")',
-               rf'\1?v={sys.argv[2]}\2'),
+              (r'((?:src|srcset)="\\./assets/stats-card\\.svg)(?:\\?v=[^"]*)?(")',
+               rf'\\1?v={sys.argv[1]}\\2'),
+              (r'((?:src|srcset)="\\./assets/streak-card\\.svg)(?:\\?v=[^"]*)?(")',
+               rf'\\1?v={sys.argv[2]}\\2'),
           )
 
           for pattern, replacement in replacements:
@@ -89,7 +82,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add README.md assets/stats-card.svg assets/streak-card.svg
           if ! git diff --staged --quiet; then
-            git commit -m "chore: refresh all-time GitHub stats cards"
+            git commit -m "chore: refresh GitHub public statistics cards"
             git push
           else
             echo "No changes to commit."
