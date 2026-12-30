@@ -105,7 +105,7 @@
 <p><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/headings/activity-m-dark.svg" /><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/headings/activity-m-light.svg" /><source media="(prefers-color-scheme: dark)" srcset="./assets/headings/activity-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/headings/activity-light.svg" /><img src="./assets/headings/activity-dark.svg" width="100%" alt="GitHub Activity" /></picture></p>
 
 <p align="center">
-<img height="168" src="./assets/stats-card.svg?v=8ff006df2faa" alt="GitHub statistics" />
+<img height="168" src="./assets/stats-card.svg?v=9d00e755f3aa" alt="GitHub statistics" />
 &nbsp;&nbsp;
 <img height="168" src="./assets/streak-card.svg?v=7d12b8b5805b" alt="GitHub contribution streak" />
 </p>
