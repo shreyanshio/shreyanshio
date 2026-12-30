@@ -107,7 +107,7 @@
 <p align="center">
 <img height="168" src="./assets/stats-card.svg?v=9d00e755f3aa" alt="GitHub statistics" />
 &nbsp;&nbsp;
-<img height="168" src="./assets/streak-card.svg?v=7d12b8b5805b" alt="GitHub contribution streak" />
+<img height="168" src="./assets/streak-card.svg?v=6d0851967690" alt="GitHub contribution streak" />
 </p>
 
 <p align="center"><sub>Commit count covers commits only. Total contributions also includes eligible pull requests and issues, so the two numbers are not expected to match.</sub></p>
