@@ -105,9 +105,9 @@
 <p><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/headings/activity-m-dark.svg" /><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/headings/activity-m-light.svg" /><source media="(prefers-color-scheme: dark)" srcset="./assets/headings/activity-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/headings/activity-light.svg" /><img src="./assets/headings/activity-dark.svg" width="100%" alt="GitHub Activity" /></picture></p>
 
 <p align="center">
-<img height="168" src="./assets/stats-card.svg?v=9d00e755f3aa" alt="GitHub statistics" />
+<img height="168" src="./assets/stats-card.svg?v=a2270f63587e" alt="GitHub statistics" />
 &nbsp;&nbsp;
-<img height="168" src="./assets/streak-card.svg?v=68b7f4afc3b7" alt="GitHub contribution streak" />
+<img height="168" src="./assets/streak-card.svg?v=134f9225123a" alt="GitHub contribution streak" />
 </p>
 
 <p align="center"><sub>Commit count covers commits only. Total contributions also includes eligible pull requests and issues, so the two numbers are not expected to match.</sub></p>
